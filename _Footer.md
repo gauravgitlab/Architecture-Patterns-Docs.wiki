@@ -81,9 +81,9 @@ The preceding example also implements the Single Responsibility Principle since 
 **Note**. An interface is created here just as an example. There could be an abstract class of SavingAccount that is implemented by a new savings account type.
 
 ### Disadvantage of not following Open Closed Principle
-Since a class or function always allows the addition of new logic, whenever new logic is added it is always necessary to test for full functionality. That requires the addition of a new test case for the added functionality and might also require the modification of an existing test case that fails because of added functionality.
-It also breaks the Single Responsibility Principle since a class or function might end up doing multiple tasks.
-Class or function maintenance becomes difficult since a class or function can become thousands of lines of code that are difficult to understand.
+* Since a class or function always allows the addition of new logic, whenever new logic is added it is always necessary to test for full functionality. That requires the addition of a new test case for the added functionality and might also require the modification of an existing test case that fails because of added functionality.
+* It also breaks the Single Responsibility Principle since a class or function might end up doing multiple tasks.
+* Class or function maintenance becomes difficult since a class or function can become thousands of lines of code that are difficult to understand.
 
 
 
