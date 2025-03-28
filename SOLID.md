@@ -3,7 +3,7 @@
 The principle says “Software entities (classes, modules, functions, etc.) should be open for extension but closed for modification”.
 So in simple words, it says that an implementation (of a class or function), once created, should be closed for further modification, in other words, one should not modify an implementation (of a class or function) of logic and/or functionality. One can do refactoring or resolve errors of implementation (of a class or function) but the implementation (of a class or function) is open for extension, in other words, one can extend the implementation (of a class or function) of logic and/or functionality.
 
-### Example of not following the principle in Application Development
+**Example of not following the principle in Application Development**
 A bank offers various types of savings accounts (Salary Saving, Regular Saving, and so on) that meet the needs of many types of customers. A bank has differing sets of rules and each savings account type has a different set of rules to calculate interest.
 
 ```csharp
